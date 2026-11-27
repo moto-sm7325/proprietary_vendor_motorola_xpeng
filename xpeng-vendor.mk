@@ -3361,7 +3361,6 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.override \
     fingerprint.goodix.default \
-    libQ6MSFR_manager_stub \
     libRbsFlow \
     libaidenoiser \
     libaidenoiserv2 \
