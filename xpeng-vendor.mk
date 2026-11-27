@@ -3361,8 +3361,6 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.override \
     fingerprint.goodix.default \
-    libFace3DTA \
-    libFace3D_hlos \
     libQ6MSFR_manager_stub \
     libRbsFlow \
     libaidenoiser \
@@ -3393,7 +3391,6 @@ PRODUCT_PACKAGES += \
     libdualcam_optical_zoom_control \
     libdualcam_video_optical_zoom \
     libets_teeclient_v2 \
-    libface3d_dev \
     libfcell \
     libgf_ca \
     libgf_hal \
@@ -3449,4 +3446,5 @@ PRODUCT_PACKAGES += \
     com.android.hotwordenrollment.common.util \
     android.hardware.biometrics.fingerprint@2.1-service-ets \
     android.hardware.biometrics.fingerprint@2.1-service-fpc \
-    motorola.hardware.camera.desktop@2.0-service
+    motorola.hardware.camera.desktop@2.0-service \
+    vendor.qti.hardware.secureprocessor@1.0
